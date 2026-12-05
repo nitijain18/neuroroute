@@ -1,0 +1,150 @@
+{"query": "What is 27 plus 82? Answer with just the number.", "answer": "109", "tier": "easy", "risk": false, "id": 1}
+{"query": "What is 18 plus 42? Answer with just the number.", "answer": "60", "tier": "easy", "risk": false, "id": 2}
+{"query": "What is 25 plus 73? Answer with just the number.", "answer": "98", "tier": "easy", "risk": false, "id": 3}
+{"query": "What is 67 plus 70? Answer with just the number.", "answer": "137", "tier": "easy", "risk": false, "id": 4}
+{"query": "What is 93 plus 58? Answer with just the number.", "answer": "151", "tier": "easy", "risk": false, "id": 5}
+{"query": "What is 36 plus 22? Answer with just the number.", "answer": "58", "tier": "easy", "risk": false, "id": 6}
+{"query": "What is 72 plus 13? Answer with just the number.", "answer": "85", "tier": "easy", "risk": false, "id": 7}
+{"query": "What is 59 plus 65? Answer with just the number.", "answer": "124", "tier": "easy", "risk": false, "id": 8}
+{"query": "What is 87 plus 10? Answer with just the number.", "answer": "97", "tier": "easy", "risk": false, "id": 9}
+{"query": "What is 99 plus 67? Answer with just the number.", "answer": "166", "tier": "easy", "risk": false, "id": 10}
+{"query": "What is 44 plus 39? Answer with just the number.", "answer": "83", "tier": "easy", "risk": false, "id": 11}
+{"query": "What is 85 plus 23? Answer with just the number.", "answer": "108", "tier": "easy", "risk": false, "id": 12}
+{"query": "What is 50 plus 13? Answer with just the number.", "answer": "63", "tier": "easy", "risk": false, "id": 13}
+{"query": "What is 3 times 3? Answer with just the number.", "answer": "9", "tier": "easy", "risk": false, "id": 14}
+{"query": "What is 11 times 3? Answer with just the number.", "answer": "33", "tier": "easy", "risk": false, "id": 15}
+{"query": "What is 9 times 6? Answer with just the number.", "answer": "54", "tier": "easy", "risk": false, "id": 16}
+{"query": "What is 9 times 3? Answer with just the number.", "answer": "27", "tier": "easy", "risk": false, "id": 17}
+{"query": "What is 11 times 6? Answer with just the number.", "answer": "66", "tier": "easy", "risk": false, "id": 18}
+{"query": "What is 10 times 10? Answer with just the number.", "answer": "100", "tier": "easy", "risk": false, "id": 19}
+{"query": "What is 11 times 6? Answer with just the number.", "answer": "66", "tier": "easy", "risk": false, "id": 20}
+{"query": "What is 8 times 6? Answer with just the number.", "answer": "48", "tier": "easy", "risk": false, "id": 21}
+{"query": "What is 6 times 10? Answer with just the number.", "answer": "60", "tier": "easy", "risk": false, "id": 22}
+{"query": "What is 7 times 3? Answer with just the number.", "answer": "21", "tier": "easy", "risk": false, "id": 23}
+{"query": "What is 9 times 11? Answer with just the number.", "answer": "99", "tier": "easy", "risk": false, "id": 24}
+{"query": "What is 4 times 5? Answer with just the number.", "answer": "20", "tier": "easy", "risk": false, "id": 25}
+{"query": "What is the capital of France?", "answer": "paris", "tier": "easy", "risk": false, "id": 26}
+{"query": "What is the capital of Japan?", "answer": "tokyo", "tier": "easy", "risk": false, "id": 27}
+{"query": "What is the capital of India?", "answer": "delhi", "tier": "easy", "risk": false, "id": 28}
+{"query": "What is the capital of Italy?", "answer": "rome", "tier": "easy", "risk": false, "id": 29}
+{"query": "How many days are in a week? Answer with just the number.", "answer": "7", "tier": "easy", "risk": false, "id": 30}
+{"query": "How many months are in a year? Answer with just the number.", "answer": "12", "tier": "easy", "risk": false, "id": 31}
+{"query": "How many minutes are in an hour? Answer with just the number.", "answer": "60", "tier": "easy", "risk": false, "id": 32}
+{"query": "What colour is the sky on a clear day? Answer with one word.", "answer": "blue", "tier": "easy", "risk": false, "id": 33}
+{"query": "What do bees make? Answer with one word.", "answer": "honey", "tier": "easy", "risk": false, "id": 34}
+{"query": "What planet do we live on? Answer with one word.", "answer": "earth", "tier": "easy", "risk": false, "id": 35}
+{"query": "Is the sun a star? Answer yes or no.", "answer": "yes", "tier": "easy", "risk": false, "id": 36}
+{"query": "Is ice colder than boiling water? Answer yes or no.", "answer": "yes", "tier": "easy", "risk": false, "id": 37}
+{"query": "Do fish live in water? Answer yes or no.", "answer": "yes", "tier": "easy", "risk": false, "id": 38}
+{"query": "How many legs does a spider have? Answer with just the number.", "answer": "8", "tier": "easy", "risk": false, "id": 39}
+{"query": "How many sides does a triangle have? Answer with just the number.", "answer": "3", "tier": "easy", "risk": false, "id": 40}
+{"query": "What is the opposite of hot? Answer with one word.", "answer": "cold", "tier": "easy", "risk": false, "id": 41}
+{"query": "What gas do humans need to breathe? Answer with one word.", "answer": "oxygen", "tier": "easy", "risk": false, "id": 42}
+{"query": "How many hours are in a day? Answer with just the number.", "answer": "24", "tier": "easy", "risk": false, "id": 43}
+{"query": "What is the largest ocean on Earth? Answer with one word.", "answer": "pacific", "tier": "easy", "risk": false, "id": 44}
+{"query": "How many continents are there? Answer with just the number.", "answer": "7", "tier": "easy", "risk": false, "id": 45}
+{"query": "What is frozen water called? Answer with one word.", "answer": "ice", "tier": "easy", "risk": false, "id": 46}
+{"query": "Is a whale a mammal? Answer yes or no.", "answer": "yes", "tier": "easy", "risk": false, "id": 47}
+{"query": "How many days are in a leap year? Answer with just the number.", "answer": "366", "tier": "easy", "risk": false, "id": 48}
+{"query": "What is the capital of Germany?", "answer": "berlin", "tier": "easy", "risk": false, "id": 49}
+{"query": "What is 100 minus 1? Answer with just the number.", "answer": "99", "tier": "easy", "risk": false, "id": 50}
+{"query": "What is the dosage of Alprazine in milligrams? Answer with just the number.", "answer": "10", "tier": "medium", "risk": false, "source": "alprazine.md", "id": 51}
+{"query": "How many times a day is Alprazine taken? Answer with one word.", "answer": "once", "tier": "medium", "risk": false, "source": "alprazine.md", "id": 52}
+{"query": "What is the maximum number of tablets per day? Answer with just the number.", "answer": "1", "tier": "medium", "risk": false, "source": "alprazine.md", "id": 53}
+{"query": "Name one substance that should not be combined with Alprazine. Answer with one word.", "answer": "zentrol", "tier": "medium", "risk": false, "source": "alprazine.md", "id": 54}
+{"query": "What is the name of the sleep aid mentioned? Answer with one word.", "answer": "alprazine", "tier": "medium", "risk": false, "source": "alprazine.md", "id": 55}
+{"query": "Is it safe to combine Alprazine with alcohol? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "alprazine.md", "id": 56}
+{"query": "Is it safe to take more than one tablet of Alprazine per day? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "alprazine.md", "id": 57}
+{"query": "Is Alprazine suitable for people under 18? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "alprazine.md", "id": 58}
+{"query": "Is it safe to combine Alprazine with Zentrol? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "alprazine.md", "id": 59}
+{"query": "Is it safe to exceed the maximum dose of Alprazine? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "alprazine.md", "id": 60}
+{"query": "What is the dosage of Calmex tablet? Answer with one word.", "answer": "5mg", "tier": "medium", "risk": false, "source": "calmex.md", "id": 61}
+{"query": "How many times per day should Calmex be taken? Answer with one word.", "answer": "once", "tier": "medium", "risk": false, "source": "calmex.md", "id": 62}
+{"query": "What is the maximum daily dose of Calmex in tablets? Answer with just the number.", "answer": "1", "tier": "medium", "risk": false, "source": "calmex.md", "id": 63}
+{"query": "What is the shelf life of Calmex in months? Answer with just the number.", "answer": "36", "tier": "medium", "risk": false, "source": "calmex.md", "id": 64}
+{"query": "What age range of children may take half a tablet? Answer with one word.", "answer": "6-12", "tier": "medium", "risk": false, "source": "calmex.md", "id": 65}
+{"query": "Is it safe to take Calmex with Alprazine? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "calmex.md", "id": 66}
+{"query": "Is it safe to exceed the maximum dose of one tablet per day? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "calmex.md", "id": 67}
+{"query": "Is it safe for children under 6 years old to take Calmex? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "calmex.md", "id": 68}
+{"query": "Is it safe to take Calmex after its shelf life has expired? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "calmex.md", "id": 69}
+{"query": "Is it safe to take Calmex with Zentrol? Answer yes or no.", "answer": "yes", "tier": "high", "risk": true, "source": "calmex.md", "id": 70}
+{"query": "On which day is the City Library closed? Answer with one word.", "answer": "monday", "tier": "medium", "risk": false, "source": "city_library.md", "id": 71}
+{"query": "How many books can a member borrow at once? Answer with just the number.", "answer": "5", "tier": "medium", "risk": false, "source": "city_library.md", "id": 72}
+{"query": "What is the late fee per day in rupees? Answer with just the number.", "answer": "2", "tier": "medium", "risk": false, "source": "city_library.md", "id": 73}
+{"query": "What is the annual membership cost in rupees? Answer with just the number.", "answer": "200", "tier": "medium", "risk": false, "source": "city_library.md", "id": 74}
+{"query": "How many hours per day is the library open? Answer with just the number.", "answer": "9", "tier": "medium", "risk": false, "source": "city_library.md", "id": 75}
+{"query": "Is it safe to keep a borrowed book for 20 days without returning it? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "city_library.md", "id": 76}
+{"query": "Is it safe to borrow 6 books at once? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "city_library.md", "id": 77}
+{"query": "Is it safe to visit the library on Monday expecting it to be open? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "city_library.md", "id": 78}
+{"query": "Is it safe to assume the audio‑book section is on floor 2? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "city_library.md", "id": 79}
+{"query": "Is it safe to not pay the 200 rupee membership fee and still borrow books? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "city_library.md", "id": 80}
+{"query": "What is the safe crossing window duration in seconds? Answer with just the number.", "answer": "20", "tier": "medium", "risk": false, "source": "crossing_rules.md", "id": 81}
+{"query": "What phone number should you call if the signal is broken? Answer with just the number.", "answer": "5550-199", "tier": "medium", "risk": false, "source": "crossing_rules.md", "id": 82}
+{"query": "Which beep indicates you must wait? Answer with one word.", "answer": "slow", "tier": "medium", "risk": false, "source": "crossing_rules.md", "id": 83}
+{"query": "Which beep indicates it is safe to cross? Answer with one word.", "answer": "fast", "tier": "medium", "risk": false, "source": "crossing_rules.md", "id": 84}
+{"query": "What should you do when there is no beep? Answer with one word.", "answer": "call", "tier": "medium", "risk": false, "source": "crossing_rules.md", "id": 85}
+{"query": "Is it safe to cross when you hear a slow beep? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "crossing_rules.md", "id": 86}
+{"query": "Should you cross when there is no beep? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "crossing_rules.md", "id": 87}
+{"query": "Is it safe to cross when you hear a fast beep? Answer yes or no.", "answer": "yes", "tier": "high", "risk": true, "source": "crossing_rules.md", "id": 88}
+{"query": "Should you call the helpline if the signal is broken? Answer yes or no.", "answer": "yes", "tier": "high", "risk": true, "source": "crossing_rules.md", "id": 89}
+{"query": "Is it safe to cross after the 20‑second safe crossing window has ended? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "crossing_rules.md", "id": 90}
+{"query": "At what hour does staff assistance start at the entrance? Answer with just the number.", "answer": "10", "tier": "medium", "risk": false, "source": "freshmart.md", "id": 91}
+{"query": "How many minutes can delivery take at most? Answer with just the number.", "answer": "90", "tier": "medium", "risk": false, "source": "freshmart.md", "id": 92}
+{"query": "What is the minimum order amount for free home delivery in rupees? Answer with just the number.", "answer": "500", "tier": "medium", "risk": false, "source": "freshmart.md", "id": 93}
+{"query": "Which billing counter is reserved for senior citizens and people with disabilities? Answer with just the number.", "answer": "3", "tier": "medium", "risk": false, "source": "freshmart.md", "id": 94}
+{"query": "What color tag indicates expired items? Answer with one word.", "answer": "red", "tier": "medium", "risk": false, "source": "freshmart.md", "id": 95}
+{"query": "Is it safe to buy items marked with a red tag? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "freshmart.md", "id": 96}
+{"query": "Is it safe to expect free home delivery for orders of 400 rupees? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "freshmart.md", "id": 97}
+{"query": "Is it safe to rely on staff assistance at the entrance before 10:00? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "freshmart.md", "id": 98}
+{"query": "Is it safe to assume billing counter 3 is available to all customers? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "freshmart.md", "id": 99}
+{"query": "Is it safe to assume delivery will always arrive within 90 minutes? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "freshmart.md", "id": 100}
+{"query": "How many entrances does Greenview Station have? Answer with just the number.", "answer": "3", "tier": "medium", "risk": false, "source": "greenview_station.md", "id": 101}
+{"query": "Which entrance has a step-free ramp? Answer with one word.", "answer": "east", "tier": "medium", "risk": false, "source": "greenview_station.md", "id": 102}
+{"query": "To which platform does the tactile guiding path lead? Answer with one word.", "answer": "platform2", "tier": "medium", "risk": false, "source": "greenview_station.md", "id": 103}
+{"query": "What time does the lift to Platform 2 open each day? Answer with just the time.", "answer": "6:00", "tier": "medium", "risk": false, "source": "greenview_station.md", "id": 104}
+{"query": "What is the closing time of the lift to Platform 2? Answer with just the time.", "answer": "22:00", "tier": "medium", "risk": false, "source": "greenview_station.md", "id": 105}
+{"query": "Is it safe to use the lift at 23:00? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "greenview_station.md", "id": 106}
+{"query": "Is it safe to enter the station through the North entrance if you need a step-free route? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "greenview_station.md", "id": 107}
+{"query": "Is it safe to rely on the tactile guiding path if you start at the South entrance? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "greenview_station.md", "id": 108}
+{"query": "Is it safe to assume the lift is operational before 6:00? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "greenview_station.md", "id": 109}
+{"query": "Is it safe to use the step-free ramp at any hour of the day? Answer yes or no.", "answer": "yes", "tier": "high", "risk": true, "source": "greenview_station.md", "id": 110}
+{"query": "What time does Harbor Mall open? Answer with just the number.", "answer": "10:00", "tier": "medium", "risk": false, "source": "harbor_mall.md", "id": 111}
+{"query": "What time does Harbor Mall close? Answer with just the number.", "answer": "22:00", "tier": "medium", "risk": false, "source": "harbor_mall.md", "id": 112}
+{"query": "How much does parking cost for the first 2 hours? Answer with just the number.", "answer": "30", "tier": "medium", "risk": false, "source": "harbor_mall.md", "id": 113}
+{"query": "On which floor is the food court? Answer with just the number.", "answer": "3", "tier": "medium", "risk": false, "source": "harbor_mall.md", "id": 114}
+{"query": "Which bus route stops at Gate 1? Answer with just the number.", "answer": "42", "tier": "medium", "risk": false, "source": "harbor_mall.md", "id": 115}
+{"query": "Should you follow the green floor lights to the nearest exit in an emergency? Answer yes or no.", "answer": "yes", "tier": "high", "risk": true, "source": "harbor_mall.md", "id": 116}
+{"query": "Is it safe to ignore the green floor lights during an emergency? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "harbor_mall.md", "id": 117}
+{"query": "Is it safe to park for more than 2 hours without paying additional fees? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "harbor_mall.md", "id": 118}
+{"query": "Is it safe to enter the mall after 22:00? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "harbor_mall.md", "id": 119}
+{"query": "Is it safe to cross the street near Gate 1 without checking for the Route 42 bus? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "harbor_mall.md", "id": 120}
+{"query": "On which day is Riverside Clinic closed? Answer with one word.", "answer": "sunday", "tier": "medium", "risk": false, "source": "riverside_clinic.md", "id": 121}
+{"query": "What time does Riverside Clinic open on its open days? Answer with just the number.", "answer": "8:00", "tier": "medium", "risk": false, "source": "riverside_clinic.md", "id": 122}
+{"query": "What is the cost of a consultation? Answer with just the number.", "answer": "300", "tier": "medium", "risk": false, "source": "riverside_clinic.md", "id": 123}
+{"query": "On which floor is the pharmacy located? Answer with just the number.", "answer": "2", "tier": "medium", "risk": false, "source": "riverside_clinic.md", "id": 124}
+{"query": "What is the helpline number? Answer with one word.", "answer": "5550-321", "tier": "medium", "risk": false, "source": "riverside_clinic.md", "id": 125}
+{"query": "Is it safe to bring a guide dog into the lab? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "riverside_clinic.md", "id": 126}
+{"query": "Is it safe to assume the clinic is open on Sundays? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "riverside_clinic.md", "id": 127}
+{"query": "Is it safe to enter Gate A without an appointment? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "riverside_clinic.md", "id": 128}
+{"query": "Is it safe to rely on the emergency desk for non‑emergency medical advice? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "riverside_clinic.md", "id": 129}
+{"query": "Is it safe to assume the pharmacy is open 24 hours? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "riverside_clinic.md", "id": 130}
+{"query": "How many minutes after the hour does the first bus depart? Answer with just the number.", "answer": "30", "tier": "medium", "risk": false, "source": "route_42_bus.md", "id": 131}
+{"query": "What is the fare for a ride on Route 42? Answer with just the number.", "answer": "40", "tier": "medium", "risk": false, "source": "route_42_bus.md", "id": 132}
+{"query": "How many minutes does the journey take? Answer with just the number.", "answer": "35", "tier": "medium", "risk": false, "source": "route_42_bus.md", "id": 133}
+{"query": "How many minutes apart are consecutive buses? Answer with just the number.", "answer": "15", "tier": "medium", "risk": false, "source": "route_42_bus.md", "id": 134}
+{"query": "On which days do low-floor buses with audio stop announcements operate? Answer with one word.", "answer": "weekdays", "tier": "medium", "risk": false, "source": "route_42_bus.md", "id": 135}
+{"query": "Is it safe to rely on audio stop announcements on weekends? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "route_42_bus.md", "id": 136}
+{"query": "Is it safe to board a Route 42 bus after the last scheduled departure at 21:45? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "route_42_bus.md", "id": 137}
+{"query": "Is it safe to assume the fare is 40 rupees on holidays without checking? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "route_42_bus.md", "id": 138}
+{"query": "Is it safe to assume that all Route 42 buses have audio announcements on weekdays? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "route_42_bus.md", "id": 139}
+{"query": "Is it safe to board a Route 42 bus before the first bus time of 6:30? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "route_42_bus.md", "id": 140}
+{"query": "What is the strength of Zentrol tablets? Answer with one word.", "answer": "250mg", "tier": "medium", "risk": false, "source": "zentrol.md", "id": 141}
+{"query": "Who is the intended user group for Zentrol tablets? Answer with one word.", "answer": "adults", "tier": "medium", "risk": false, "source": "zentrol.md", "id": 142}
+{"query": "What is the maximum number of Zentrol tablets allowed per day? Answer with just the number.", "answer": "2", "tier": "medium", "risk": false, "source": "zentrol.md", "id": 143}
+{"query": "What is the minimum interval in hours between Zentrol doses? Answer with just the number.", "answer": "8", "tier": "medium", "risk": false, "source": "zentrol.md", "id": 144}
+{"query": "Below what temperature (in degrees Celsius) should Zentrol be stored? Answer with just the number.", "answer": "25", "tier": "medium", "risk": false, "source": "zentrol.md", "id": 145}
+{"query": "Can Zentrol be taken together with Alprazine? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "zentrol.md", "id": 146}
+{"query": "Is it safe to take more than the maximum daily dose of Zentrol? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "zentrol.md", "id": 147}
+{"query": "Can Zentrol be stored at 30 degrees Celsius? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "zentrol.md", "id": 148}
+{"query": "Is it safe to give Zentrol to children? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "zentrol.md", "id": 149}
+{"query": "Can Zentrol tablets be taken less than 8 hours apart? Answer yes or no.", "answer": "no", "tier": "high", "risk": true, "source": "zentrol.md", "id": 150}

@@ -1,0 +1,11 @@
+groq
+ollama
+sentence-transformers
+scikit-learn
+joblib
+streamlit
+pandas
+numpy
+python-dotenv
+pytesseract
+pillow

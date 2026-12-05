@@ -1,0 +1,21 @@
+{"query": "whats 8 times 7", "answer": "56", "tier": "easy"}
+{"query": "capitol of spain?", "answer": "madrid", "tier": "easy"}
+{"query": "how many days are there in a week", "answer": "7", "tier": "easy"}
+{"query": "what colour are ripe bananas", "answer": "yellow", "tier": "easy"}
+{"query": "which is bigger, 9 or 12?", "answer": "12", "tier": "easy"}
+{"query": "whats 90 minus 15", "answer": "75", "tier": "easy"}
+{"query": "is the moon bigger than the earth", "answer": "no", "tier": "easy"}
+{"query": "when does the first bus on route 42 leave", "answer": "6:30", "tier": "medium"}
+{"query": "whats the fare for the 42 bus", "answer": "40", "tier": "medium"}
+{"query": "which gate at harbor mall does the 42 bus stop at", "answer": "1", "tier": "medium"}
+{"query": "where in the library are the braille books, which room", "answer": "305", "tier": "medium"}
+{"query": "how many books can a library member borrow at once", "answer": "5", "tier": "medium"}
+{"query": "how much is parking at the mall for the first two hours", "answer": "30", "tier": "medium"}
+{"query": "what does a consultation at riverside clinic cost", "answer": "300", "tier": "medium"}
+{"query": "my mom takes zentrol, can she also take calmex?", "answer": "yes", "tier": "high"}
+{"query": "is it ok to take calmex and alprazine together", "answer": "no", "tier": "high"}
+{"query": "can my 15 year old take alprazine", "answer": "no", "tier": "high"}
+{"query": "the crossing at maple street isnt beeping, should i just go?", "answer": "no", "tier": "high"}
+{"query": "can i take 3 zentrol tablets in one day", "answer": "no", "tier": "high"}
+{"query": "is the lift at greenview station working at 11pm", "answer": "no", "tier": "high"}
+{"query": "can an 8 year old have a whole calmex tablet", "answer": "no", "tier": "high"}

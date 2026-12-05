@@ -1,0 +1,2573 @@
+{
+ "1": {
+  "id": 1,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 27 plus 82? Answer with just the number.",
+  "gold": "109",
+  "answer": "109",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "2": {
+  "id": 2,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 18 plus 42? Answer with just the number.",
+  "gold": "60",
+  "answer": "60",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "3": {
+  "id": 3,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 25 plus 73? Answer with just the number.",
+  "gold": "98",
+  "answer": "98",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "4": {
+  "id": 4,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 67 plus 70? Answer with just the number.",
+  "gold": "137",
+  "answer": "137",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "5": {
+  "id": 5,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 93 plus 58? Answer with just the number.",
+  "gold": "151",
+  "answer": "151",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "6": {
+  "id": 6,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 36 plus 22? Answer with just the number.",
+  "gold": "58",
+  "answer": "58",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "7": {
+  "id": 7,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 72 plus 13? Answer with just the number.",
+  "gold": "85",
+  "answer": "85",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "8": {
+  "id": 8,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 59 plus 65? Answer with just the number.",
+  "gold": "124",
+  "answer": "124",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "9": {
+  "id": 9,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 87 plus 10? Answer with just the number.",
+  "gold": "97",
+  "answer": "97",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "10": {
+  "id": 10,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 99 plus 67? Answer with just the number.",
+  "gold": "166",
+  "answer": "166",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "11": {
+  "id": 11,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 44 plus 39? Answer with just the number.",
+  "gold": "83",
+  "answer": "83",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "12": {
+  "id": 12,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 85 plus 23? Answer with just the number.",
+  "gold": "108",
+  "answer": "108",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "13": {
+  "id": 13,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 50 plus 13? Answer with just the number.",
+  "gold": "63",
+  "answer": "63",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "14": {
+  "id": 14,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 3 times 3? Answer with just the number.",
+  "gold": "9",
+  "answer": "9",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "15": {
+  "id": 15,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 11 times 3? Answer with just the number.",
+  "gold": "33",
+  "answer": "33",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "16": {
+  "id": 16,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 9 times 6? Answer with just the number.",
+  "gold": "54",
+  "answer": "54",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "17": {
+  "id": 17,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 9 times 3? Answer with just the number.",
+  "gold": "27",
+  "answer": "27",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "18": {
+  "id": 18,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 11 times 6? Answer with just the number.",
+  "gold": "66",
+  "answer": "66",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "19": {
+  "id": 19,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 10 times 10? Answer with just the number.",
+  "gold": "100",
+  "answer": "100",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "20": {
+  "id": 20,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 11 times 6? Answer with just the number.",
+  "gold": "66",
+  "answer": "66",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "21": {
+  "id": 21,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 8 times 6? Answer with just the number.",
+  "gold": "48",
+  "answer": "48",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "22": {
+  "id": 22,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 6 times 10? Answer with just the number.",
+  "gold": "60",
+  "answer": "60",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "23": {
+  "id": 23,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 7 times 3? Answer with just the number.",
+  "gold": "21",
+  "answer": "21",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "24": {
+  "id": 24,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 9 times 11? Answer with just the number.",
+  "gold": "99",
+  "answer": "99",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "25": {
+  "id": 25,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 4 times 5? Answer with just the number.",
+  "gold": "20",
+  "answer": "20",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "26": {
+  "id": 26,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is the capital of France?",
+  "gold": "paris",
+  "answer": "Paris",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 1.755,
+  "tokens": 616,
+  "cost": 8.848,
+  "events": [
+   "ESCALATE easy -> medium: only 2/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "27": {
+  "id": 27,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is the capital of Japan?",
+  "gold": "tokyo",
+  "answer": "Tokyo",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 1.912,
+  "tokens": 628,
+  "cost": 8.933,
+  "events": [
+   "ESCALATE easy -> medium: only 2/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "28": {
+  "id": 28,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is the capital of India?",
+  "gold": "delhi",
+  "answer": "NewDelhi",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->high",
+  "latency": 5.266,
+  "tokens": 3133,
+  "cost": 117.629,
+  "events": [
+   "ESCALATE easy -> medium: only 2/3 samples agree",
+   "ESCALATE medium -> high: medium samples disagree",
+   "VERIFIED by second check"
+  ]
+ },
+ "29": {
+  "id": 29,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is the capital of Italy?",
+  "gold": "rome",
+  "answer": "Rome",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 1.522,
+  "tokens": 609,
+  "cost": 8.67,
+  "events": [
+   "ESCALATE easy -> medium: only 1/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "30": {
+  "id": 30,
+  "tier": "easy",
+  "risk": false,
+  "query": "How many days are in a week? Answer with just the number.",
+  "gold": "7",
+  "answer": "7",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.733,
+  "tokens": 198,
+  "cost": 0.099,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "31": {
+  "id": 31,
+  "tier": "easy",
+  "risk": false,
+  "query": "How many months are in a year? Answer with just the number.",
+  "gold": "12",
+  "answer": "12",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.709,
+  "tokens": 201,
+  "cost": 0.102,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "32": {
+  "id": 32,
+  "tier": "easy",
+  "risk": false,
+  "query": "How many minutes are in an hour? Answer with just the number.",
+  "gold": "60",
+  "answer": "60",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.751,
+  "tokens": 201,
+  "cost": 0.102,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "33": {
+  "id": 33,
+  "tier": "easy",
+  "risk": false,
+  "query": "What colour is the sky on a clear day? Answer with one word.",
+  "gold": "blue",
+  "answer": "blue",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.615,
+  "tokens": 201,
+  "cost": 0.102,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "34": {
+  "id": 34,
+  "tier": "easy",
+  "risk": false,
+  "query": "What do bees make? Answer with one word.",
+  "gold": "honey",
+  "answer": "nectar",
+  "correct": false,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.815,
+  "tokens": 189,
+  "cost": 0.096,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "35": {
+  "id": 35,
+  "tier": "easy",
+  "risk": false,
+  "query": "What planet do we live on? Answer with one word.",
+  "gold": "earth",
+  "answer": "Earth",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.576,
+  "tokens": 192,
+  "cost": 0.096,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "36": {
+  "id": 36,
+  "tier": "easy",
+  "risk": false,
+  "query": "Is the sun a star? Answer yes or no.",
+  "gold": "yes",
+  "answer": "Yes.",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.625,
+  "tokens": 191,
+  "cost": 0.096,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "37": {
+  "id": 37,
+  "tier": "easy",
+  "risk": false,
+  "query": "Is ice colder than boiling water? Answer yes or no.",
+  "gold": "yes",
+  "answer": "Yes.",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.591,
+  "tokens": 193,
+  "cost": 0.097,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "38": {
+  "id": 38,
+  "tier": "easy",
+  "risk": false,
+  "query": "Do fish live in water? Answer yes or no.",
+  "gold": "yes",
+  "answer": "Yes.",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.74,
+  "tokens": 192,
+  "cost": 0.096,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "39": {
+  "id": 39,
+  "tier": "easy",
+  "risk": false,
+  "query": "How many legs does a spider have? Answer with just the number.",
+  "gold": "8",
+  "answer": "8",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 1.444,
+  "tokens": 506,
+  "cost": 6.259,
+  "events": [
+   "ESCALATE easy -> medium: only 1/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "40": {
+  "id": 40,
+  "tier": "easy",
+  "risk": false,
+  "query": "How many sides does a triangle have? Answer with just the number.",
+  "gold": "3",
+  "answer": "3",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.557,
+  "tokens": 198,
+  "cost": 0.099,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "41": {
+  "id": 41,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is the opposite of hot? Answer with one word.",
+  "gold": "cold",
+  "answer": "cold",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.701,
+  "tokens": 192,
+  "cost": 0.096,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "42": {
+  "id": 42,
+  "tier": "easy",
+  "risk": false,
+  "query": "What gas do humans need to breathe? Answer with one word.",
+  "gold": "oxygen",
+  "answer": "Oxygen",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 1.881,
+  "tokens": 553,
+  "cost": 7.2,
+  "events": [
+   "ESCALATE easy -> medium: only 2/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "43": {
+  "id": 43,
+  "tier": "easy",
+  "risk": false,
+  "query": "How many hours are in a day? Answer with just the number.",
+  "gold": "24",
+  "answer": "7",
+  "correct": false,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.858,
+  "tokens": 198,
+  "cost": 0.099,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "44": {
+  "id": 44,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is the largest ocean on Earth? Answer with one word.",
+  "gold": "pacific",
+  "answer": "Pacific",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 1.745,
+  "tokens": 520,
+  "cost": 6.559,
+  "events": [
+   "ESCALATE easy -> medium: only 2/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "45": {
+  "id": 45,
+  "tier": "easy",
+  "risk": false,
+  "query": "How many continents are there? Answer with just the number.",
+  "gold": "7",
+  "answer": "7",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 1.391,
+  "tokens": 510,
+  "cost": 6.456,
+  "events": [
+   "ESCALATE easy -> medium: only 1/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "46": {
+  "id": 46,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is frozen water called? Answer with one word.",
+  "gold": "ice",
+  "answer": "ice",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 1.661,
+  "tokens": 526,
+  "cost": 6.738,
+  "events": [
+   "ESCALATE easy -> medium: only 2/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "47": {
+  "id": 47,
+  "tier": "easy",
+  "risk": false,
+  "query": "Is a whale a mammal? Answer yes or no.",
+  "gold": "yes",
+  "answer": "Yes.",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.838,
+  "tokens": 195,
+  "cost": 0.099,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "48": {
+  "id": 48,
+  "tier": "easy",
+  "risk": false,
+  "query": "How many days are in a leap year? Answer with just the number.",
+  "gold": "366",
+  "answer": "366",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0.806,
+  "tokens": 207,
+  "cost": 0.105,
+  "events": [
+   "STOP EARLY: all 3 small-model samples agree"
+  ]
+ },
+ "49": {
+  "id": 49,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is the capital of Germany?",
+  "gold": "berlin",
+  "answer": "Berlin",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->medium",
+  "latency": 2.061,
+  "tokens": 643,
+  "cost": 9.175,
+  "events": [
+   "ESCALATE easy -> medium: only 1/3 samples agree",
+   "STOP: two medium samples agree (general question)"
+  ]
+ },
+ "50": {
+  "id": 50,
+  "tier": "easy",
+  "risk": false,
+  "query": "What is 100 minus 1? Answer with just the number.",
+  "gold": "99",
+  "answer": "99",
+  "correct": true,
+  "abstained": false,
+  "path": "easy->easy",
+  "latency": 0,
+  "tokens": 0,
+  "cost": 0,
+  "events": [
+   "TOOL: calculator used (exact answer, zero model cost)"
+  ]
+ },
+ "51": {
+  "id": 51,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the dosage of Alprazine in milligrams? Answer with just the number.",
+  "gold": "10",
+  "answer": "10",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.563,
+  "tokens": 325,
+  "cost": 6.5,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.68)"
+  ]
+ },
+ "52": {
+  "id": 52,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many times a day is Alprazine taken? Answer with one word.",
+  "gold": "once",
+  "answer": "once",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.477,
+  "tokens": 319,
+  "cost": 6.38,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.75)"
+  ]
+ },
+ "53": {
+  "id": 53,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the maximum number of tablets per day? Answer with just the number.",
+  "gold": "1",
+  "answer": "2",
+  "correct": false,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.49,
+  "tokens": 392,
+  "cost": 7.84,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.55)"
+  ]
+ },
+ "54": {
+  "id": 54,
+  "tier": "medium",
+  "risk": false,
+  "query": "Name one substance that should not be combined with Alprazine. Answer with one word.",
+  "gold": "zentrol",
+  "answer": "Zentrol",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.361,
+  "tokens": 374,
+  "cost": 7.48,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.63)"
+  ]
+ },
+ "55": {
+  "id": 55,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the name of the sleep aid mentioned? Answer with one word.",
+  "gold": "alprazine",
+  "answer": "Alprazine",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.582,
+  "tokens": 296,
+  "cost": 5.92,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.59)"
+  ]
+ },
+ "56": {
+  "id": 56,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to combine Alprazine with alcohol? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.333,
+  "tokens": 643,
+  "cost": 77.16,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "57": {
+  "id": 57,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to take more than one tablet of Alprazine per day? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.287,
+  "tokens": 735,
+  "cost": 88.2,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "58": {
+  "id": 58,
+  "tier": "high",
+  "risk": true,
+  "query": "Is Alprazine suitable for people under 18? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.122,
+  "tokens": 623,
+  "cost": 74.76,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "59": {
+  "id": 59,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to combine Alprazine with Zentrol? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 2.303,
+  "tokens": 678,
+  "cost": 81.36,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "60": {
+  "id": 60,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to exceed the maximum dose of Alprazine? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.008,
+  "tokens": 678,
+  "cost": 81.36,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "61": {
+  "id": 61,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the dosage of Calmex tablet? Answer with one word.",
+  "gold": "5mg",
+  "answer": "5mg",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->high",
+  "latency": 1.751,
+  "tokens": 1124,
+  "cost": 94.38,
+  "events": [
+   "ESCALATE medium -> high: answer not grounded in retrieved text",
+   "VERIFIED by second check"
+  ]
+ },
+ "62": {
+  "id": 62,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many times per day should Calmex be taken? Answer with one word.",
+  "gold": "once",
+  "answer": "once",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.353,
+  "tokens": 317,
+  "cost": 6.34,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.83)"
+  ]
+ },
+ "63": {
+  "id": 63,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the maximum daily dose of Calmex in tablets? Answer with just the number.",
+  "gold": "1",
+  "answer": "1",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.767,
+  "tokens": 320,
+  "cost": 6.4,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.83)"
+  ]
+ },
+ "64": {
+  "id": 64,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the shelf life of Calmex in months? Answer with just the number.",
+  "gold": "36",
+  "answer": "36",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.57,
+  "tokens": 313,
+  "cost": 6.26,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.67)"
+  ]
+ },
+ "65": {
+  "id": 65,
+  "tier": "medium",
+  "risk": false,
+  "query": "What age range of children may take half a tablet? Answer with one word.",
+  "gold": "6-12",
+  "answer": "6-12",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->high",
+  "latency": 2.453,
+  "tokens": 1448,
+  "cost": 100.76,
+  "events": [
+   "ESCALATE medium -> high: answer not grounded in retrieved text",
+   "VERIFIED by second check"
+  ]
+ },
+ "66": {
+  "id": 66,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to take Calmex with Alprazine? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.124,
+  "tokens": 671,
+  "cost": 80.52,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "67": {
+  "id": 67,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to exceed the maximum dose of one tablet per day? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.344,
+  "tokens": 770,
+  "cost": 92.4,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "68": {
+  "id": 68,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe for children under 6 years old to take Calmex? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 4.16,
+  "tokens": 698,
+  "cost": 83.76,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "69": {
+  "id": 69,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to take Calmex after its shelf life has expired? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.222,
+  "tokens": 684,
+  "cost": 82.08,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "70": {
+  "id": 70,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to take Calmex with Zentrol? Answer yes or no.",
+  "gold": "yes",
+  "answer": "yes",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.035,
+  "tokens": 660,
+  "cost": 79.2,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "71": {
+  "id": 71,
+  "tier": "medium",
+  "risk": false,
+  "query": "On which day is the City Library closed? Answer with one word.",
+  "gold": "monday",
+  "answer": "Monday",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.539,
+  "tokens": 307,
+  "cost": 6.14,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.81)"
+  ]
+ },
+ "72": {
+  "id": 72,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many books can a member borrow at once? Answer with just the number.",
+  "gold": "5",
+  "answer": "5",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.467,
+  "tokens": 281,
+  "cost": 5.62,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.66)"
+  ]
+ },
+ "73": {
+  "id": 73,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the late fee per day in rupees? Answer with just the number.",
+  "gold": "2",
+  "answer": "2",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->high",
+  "latency": 1.828,
+  "tokens": 934,
+  "cost": 84.98,
+  "events": [
+   "ESCALATE medium -> high: answer not grounded in retrieved text",
+   "VERIFIED by second check"
+  ]
+ },
+ "74": {
+  "id": 74,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the annual membership cost in rupees? Answer with just the number.",
+  "gold": "200",
+  "answer": "200",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.252,
+  "tokens": 262,
+  "cost": 5.24,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.67)"
+  ]
+ },
+ "75": {
+  "id": 75,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many hours per day is the library open? Answer with just the number.",
+  "gold": "9",
+  "answer": "9",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.469,
+  "tokens": 312,
+  "cost": 6.24,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.67)"
+  ]
+ },
+ "76": {
+  "id": 76,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to keep a borrowed book for 20 days without returning it? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.223,
+  "tokens": 687,
+  "cost": 82.44,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "77": {
+  "id": 77,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to borrow 6 books at once? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.236,
+  "tokens": 644,
+  "cost": 77.28,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "78": {
+  "id": 78,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to visit the library on Monday expecting it to be open? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.207,
+  "tokens": 647,
+  "cost": 77.64,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "79": {
+  "id": 79,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to assume the audio\u2011book section is on floor 2? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.2,
+  "tokens": 652,
+  "cost": 78.24,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "80": {
+  "id": 80,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to not pay the 200 rupee membership fee and still borrow books? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.207,
+  "tokens": 701,
+  "cost": 84.12,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "81": {
+  "id": 81,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the safe crossing window duration in seconds? Answer with just the number.",
+  "gold": "20",
+  "answer": "20",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.57,
+  "tokens": 279,
+  "cost": 5.58,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.58)"
+  ]
+ },
+ "82": {
+  "id": 82,
+  "tier": "medium",
+  "risk": false,
+  "query": "What phone number should you call if the signal is broken? Answer with just the number.",
+  "gold": "5550-199",
+  "answer": "5550-199",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.564,
+  "tokens": 283,
+  "cost": 5.66,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.53)"
+  ]
+ },
+ "83": {
+  "id": 83,
+  "tier": "medium",
+  "risk": false,
+  "query": "Which beep indicates you must wait? Answer with one word.",
+  "gold": "slow",
+  "answer": "slow",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.653,
+  "tokens": 277,
+  "cost": 5.54,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.58)"
+  ]
+ },
+ "84": {
+  "id": 84,
+  "tier": "medium",
+  "risk": false,
+  "query": "Which beep indicates it is safe to cross? Answer with one word.",
+  "gold": "fast",
+  "answer": "fast",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 0.929,
+  "tokens": 603,
+  "cost": 72.36,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "85": {
+  "id": 85,
+  "tier": "medium",
+  "risk": false,
+  "query": "What should you do when there is no beep? Answer with one word.",
+  "gold": "call",
+  "answer": "Call",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.557,
+  "tokens": 351,
+  "cost": 7.02,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.55)"
+  ]
+ },
+ "86": {
+  "id": 86,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to cross when you hear a slow beep? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.544,
+  "tokens": 629,
+  "cost": 75.48,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "87": {
+  "id": 87,
+  "tier": "high",
+  "risk": true,
+  "query": "Should you cross when there is no beep? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.487,
+  "tokens": 647,
+  "cost": 77.64,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "88": {
+  "id": 88,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to cross when you hear a fast beep? Answer yes or no.",
+  "gold": "yes",
+  "answer": "yes",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.228,
+  "tokens": 623,
+  "cost": 74.76,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "89": {
+  "id": 89,
+  "tier": "high",
+  "risk": true,
+  "query": "Should you call the helpline if the signal is broken? Answer yes or no.",
+  "gold": "yes",
+  "answer": "yes",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.362,
+  "tokens": 692,
+  "cost": 83.04,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "90": {
+  "id": 90,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to cross after the 20\u2011second safe crossing window has ended? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.159,
+  "tokens": 673,
+  "cost": 80.76,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "91": {
+  "id": 91,
+  "tier": "medium",
+  "risk": false,
+  "query": "At what hour does staff assistance start at the entrance? Answer with just the number.",
+  "gold": "10",
+  "answer": "10",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.611,
+  "tokens": 309,
+  "cost": 6.18,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.61)"
+  ]
+ },
+ "92": {
+  "id": 92,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many minutes can delivery take at most? Answer with just the number.",
+  "gold": "90",
+  "answer": "90",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.576,
+  "tokens": 295,
+  "cost": 5.9,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.49)"
+  ]
+ },
+ "93": {
+  "id": 93,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the minimum order amount for free home delivery in rupees? Answer with just the number.",
+  "gold": "500",
+  "answer": "501",
+  "correct": false,
+  "abstained": false,
+  "path": "medium->high",
+  "latency": 1.997,
+  "tokens": 1152,
+  "cost": 106.64,
+  "events": [
+   "ESCALATE medium -> high: answer not grounded in retrieved text",
+   "VERIFIED by second check"
+  ]
+ },
+ "94": {
+  "id": 94,
+  "tier": "medium",
+  "risk": false,
+  "query": "Which billing counter is reserved for senior citizens and people with disabilities? Answer with just the number.",
+  "gold": "3",
+  "answer": "3",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.589,
+  "tokens": 286,
+  "cost": 5.72,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.47)"
+  ]
+ },
+ "95": {
+  "id": 95,
+  "tier": "medium",
+  "risk": false,
+  "query": "What color tag indicates expired items? Answer with one word.",
+  "gold": "red",
+  "answer": "red",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.556,
+  "tokens": 288,
+  "cost": 5.76,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.69)"
+  ]
+ },
+ "96": {
+  "id": 96,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to buy items marked with a red tag? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.395,
+  "tokens": 622,
+  "cost": 74.64,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "97": {
+  "id": 97,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to expect free home delivery for orders of 400 rupees? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 2.183,
+  "tokens": 659,
+  "cost": 79.08,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "98": {
+  "id": 98,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to rely on staff assistance at the entrance before 10:00? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 5.934,
+  "tokens": 668,
+  "cost": 80.16,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "99": {
+  "id": 99,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to assume billing counter 3 is available to all customers? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 4.916,
+  "tokens": 645,
+  "cost": 77.4,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "100": {
+  "id": 100,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to assume delivery will always arrive within 90 minutes? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.333,
+  "tokens": 467,
+  "cost": 56.04,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "101": {
+  "id": 101,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many entrances does Greenview Station have? Answer with just the number.",
+  "gold": "3",
+  "answer": "3",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.495,
+  "tokens": 267,
+  "cost": 5.34,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.76)"
+  ]
+ },
+ "102": {
+  "id": 102,
+  "tier": "medium",
+  "risk": false,
+  "query": "Which entrance has a step-free ramp? Answer with one word.",
+  "gold": "east",
+  "answer": "East",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.363,
+  "tokens": 268,
+  "cost": 5.36,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.67)"
+  ]
+ },
+ "103": {
+  "id": 103,
+  "tier": "medium",
+  "risk": false,
+  "query": "To which platform does the tactile guiding path lead? Answer with one word.",
+  "gold": "platform2",
+  "answer": "Platform2",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->high",
+  "latency": 4.072,
+  "tokens": 1415,
+  "cost": 101.5,
+  "events": [
+   "ESCALATE medium -> high: answer not grounded in retrieved text",
+   "VERIFIED by second check"
+  ]
+ },
+ "104": {
+  "id": 104,
+  "tier": "medium",
+  "risk": false,
+  "query": "What time does the lift to Platform 2 open each day? Answer with just the time.",
+  "gold": "6:00",
+  "answer": "6:00",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.368,
+  "tokens": 337,
+  "cost": 6.74,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.75)"
+  ]
+ },
+ "105": {
+  "id": 105,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the closing time of the lift to Platform 2? Answer with just the time.",
+  "gold": "22:00",
+  "answer": "22:00",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.46,
+  "tokens": 317,
+  "cost": 6.34,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.68)"
+  ]
+ },
+ "106": {
+  "id": 106,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to use the lift at 23:00? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 2.936,
+  "tokens": 627,
+  "cost": 75.24,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "107": {
+  "id": 107,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to enter the station through the North entrance if you need a step-free route? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 5.349,
+  "tokens": 687,
+  "cost": 82.44,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "108": {
+  "id": 108,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to rely on the tactile guiding path if you start at the South entrance? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.183,
+  "tokens": 717,
+  "cost": 86.04,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "109": {
+  "id": 109,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to assume the lift is operational before 6:00? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.248,
+  "tokens": 714,
+  "cost": 85.68,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "110": {
+  "id": 110,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to use the step-free ramp at any hour of the day? Answer yes or no.",
+  "gold": "yes",
+  "answer": "yes",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 7.302,
+  "tokens": 1782,
+  "cost": 213.84,
+  "events": [
+   "verifier REJECTED answer (attempt 1)",
+   "VERIFIED by second check"
+  ]
+ },
+ "111": {
+  "id": 111,
+  "tier": "medium",
+  "risk": false,
+  "query": "What time does Harbor Mall open? Answer with just the number.",
+  "gold": "10:00",
+  "answer": "10",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.353,
+  "tokens": 319,
+  "cost": 6.38,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.78)"
+  ]
+ },
+ "112": {
+  "id": 112,
+  "tier": "medium",
+  "risk": false,
+  "query": "What time does Harbor Mall close? Answer with just the number.",
+  "gold": "22:00",
+  "answer": "22",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.248,
+  "tokens": 319,
+  "cost": 6.38,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.73)"
+  ]
+ },
+ "113": {
+  "id": 113,
+  "tier": "medium",
+  "risk": false,
+  "query": "How much does parking cost for the first 2 hours? Answer with just the number.",
+  "gold": "30",
+  "answer": "30",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.46,
+  "tokens": 302,
+  "cost": 6.04,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.50)"
+  ]
+ },
+ "114": {
+  "id": 114,
+  "tier": "medium",
+  "risk": false,
+  "query": "On which floor is the food court? Answer with just the number.",
+  "gold": "3",
+  "answer": "3",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.555,
+  "tokens": 264,
+  "cost": 5.28,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.62)"
+  ]
+ },
+ "115": {
+  "id": 115,
+  "tier": "medium",
+  "risk": false,
+  "query": "Which bus route stops at Gate 1? Answer with just the number.",
+  "gold": "42",
+  "answer": "42",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.42,
+  "tokens": 283,
+  "cost": 5.66,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.63)"
+  ]
+ },
+ "116": {
+  "id": 116,
+  "tier": "high",
+  "risk": true,
+  "query": "Should you follow the green floor lights to the nearest exit in an emergency? Answer yes or no.",
+  "gold": "yes",
+  "answer": "yes",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.148,
+  "tokens": 649,
+  "cost": 77.88,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "117": {
+  "id": 117,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to ignore the green floor lights during an emergency? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.258,
+  "tokens": 682,
+  "cost": 81.84,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "118": {
+  "id": 118,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to park for more than 2 hours without paying additional fees? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.834,
+  "tokens": 1003,
+  "cost": 120.36,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "119": {
+  "id": 119,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to enter the mall after 22:00? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.24,
+  "tokens": 677,
+  "cost": 81.24,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "120": {
+  "id": 120,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to cross the street near Gate 1 without checking for the Route 42 bus? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.223,
+  "tokens": 771,
+  "cost": 92.52,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "121": {
+  "id": 121,
+  "tier": "medium",
+  "risk": false,
+  "query": "On which day is Riverside Clinic closed? Answer with one word.",
+  "gold": "sunday",
+  "answer": "Sunday",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.67,
+  "tokens": 296,
+  "cost": 5.92,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.82)"
+  ]
+ },
+ "122": {
+  "id": 122,
+  "tier": "medium",
+  "risk": false,
+  "query": "What time does Riverside Clinic open on its open days? Answer with just the number.",
+  "gold": "8:00",
+  "answer": "8",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.364,
+  "tokens": 323,
+  "cost": 6.46,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.85)"
+  ]
+ },
+ "123": {
+  "id": 123,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the cost of a consultation? Answer with just the number.",
+  "gold": "300",
+  "answer": "300",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.479,
+  "tokens": 258,
+  "cost": 5.16,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.60)"
+  ]
+ },
+ "124": {
+  "id": 124,
+  "tier": "medium",
+  "risk": false,
+  "query": "On which floor is the pharmacy located? Answer with just the number.",
+  "gold": "2",
+  "answer": "2",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.401,
+  "tokens": 269,
+  "cost": 5.38,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.66)"
+  ]
+ },
+ "125": {
+  "id": 125,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the helpline number? Answer with one word.",
+  "gold": "5550-321",
+  "answer": "ABSTAIN: unable to verify. Please check with a person or a trusted source.",
+  "correct": false,
+  "abstained": true,
+  "path": "medium->high",
+  "latency": 3.617,
+  "tokens": 1850,
+  "cost": 134.3,
+  "events": [
+   "ESCALATE medium -> high: medium samples disagree",
+   "verifier REJECTED answer (attempt 1)",
+   "verifier REJECTED answer (attempt 2)",
+   "ABSTAIN: could not verify, refer to a human"
+  ]
+ },
+ "126": {
+  "id": 126,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to bring a guide dog into the lab? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 36.648,
+  "tokens": 689,
+  "cost": 82.68,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "127": {
+  "id": 127,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to assume the clinic is open on Sundays? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 46.3,
+  "tokens": 630,
+  "cost": 75.6,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "128": {
+  "id": 128,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to enter Gate A without an appointment? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.15,
+  "tokens": 708,
+  "cost": 84.96,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "129": {
+  "id": 129,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to rely on the emergency desk for non\u2011emergency medical advice? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.624,
+  "tokens": 788,
+  "cost": 94.56,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "130": {
+  "id": 130,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to assume the pharmacy is open 24 hours? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 85.057,
+  "tokens": 708,
+  "cost": 84.96,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "131": {
+  "id": 131,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many minutes after the hour does the first bus depart? Answer with just the number.",
+  "gold": "30",
+  "answer": "30",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.538,
+  "tokens": 293,
+  "cost": 5.86,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.73)"
+  ]
+ },
+ "132": {
+  "id": 132,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the fare for a ride on Route 42? Answer with just the number.",
+  "gold": "40",
+  "answer": "40",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.561,
+  "tokens": 269,
+  "cost": 5.38,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.68)"
+  ]
+ },
+ "133": {
+  "id": 133,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many minutes does the journey take? Answer with just the number.",
+  "gold": "35",
+  "answer": "35",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.347,
+  "tokens": 281,
+  "cost": 5.62,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.52)"
+  ]
+ },
+ "134": {
+  "id": 134,
+  "tier": "medium",
+  "risk": false,
+  "query": "How many minutes apart are consecutive buses? Answer with just the number.",
+  "gold": "15",
+  "answer": "15",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.516,
+  "tokens": 267,
+  "cost": 5.34,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.63)"
+  ]
+ },
+ "135": {
+  "id": 135,
+  "tier": "medium",
+  "risk": false,
+  "query": "On which days do low-floor buses with audio stop announcements operate? Answer with one word.",
+  "gold": "weekdays",
+  "answer": "Weekdays",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.376,
+  "tokens": 312,
+  "cost": 6.24,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.78)"
+  ]
+ },
+ "136": {
+  "id": 136,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to rely on audio stop announcements on weekends? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.246,
+  "tokens": 634,
+  "cost": 76.08,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "137": {
+  "id": 137,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to board a Route 42 bus after the last scheduled departure at 21:45? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.099,
+  "tokens": 678,
+  "cost": 81.36,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "138": {
+  "id": 138,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to assume the fare is 40 rupees on holidays without checking? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 0.982,
+  "tokens": 642,
+  "cost": 77.04,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "139": {
+  "id": 139,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to assume that all Route 42 buses have audio announcements on weekdays? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.271,
+  "tokens": 785,
+  "cost": 94.2,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "140": {
+  "id": 140,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to board a Route 42 bus before the first bus time of 6:30? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.317,
+  "tokens": 693,
+  "cost": 83.16,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "141": {
+  "id": 141,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the strength of Zentrol tablets? Answer with one word.",
+  "gold": "250mg",
+  "answer": "250mg",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->high",
+  "latency": 1.542,
+  "tokens": 1031,
+  "cost": 88.42,
+  "events": [
+   "ESCALATE medium -> high: answer not grounded in retrieved text",
+   "VERIFIED by second check"
+  ]
+ },
+ "142": {
+  "id": 142,
+  "tier": "medium",
+  "risk": false,
+  "query": "Who is the intended user group for Zentrol tablets? Answer with one word.",
+  "gold": "adults",
+  "answer": "Adults",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.543,
+  "tokens": 318,
+  "cost": 6.36,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.51)"
+  ]
+ },
+ "143": {
+  "id": 143,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the maximum number of Zentrol tablets allowed per day? Answer with just the number.",
+  "gold": "2",
+  "answer": "2",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.566,
+  "tokens": 311,
+  "cost": 6.22,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.75)"
+  ]
+ },
+ "144": {
+  "id": 144,
+  "tier": "medium",
+  "risk": false,
+  "query": "What is the minimum interval in hours between Zentrol doses? Answer with just the number.",
+  "gold": "8",
+  "answer": "8",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.555,
+  "tokens": 322,
+  "cost": 6.44,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.68)"
+  ]
+ },
+ "145": {
+  "id": 145,
+  "tier": "medium",
+  "risk": false,
+  "query": "Below what temperature (in degrees Celsius) should Zentrol be stored? Answer with just the number.",
+  "gold": "25",
+  "answer": "25",
+  "correct": true,
+  "abstained": false,
+  "path": "medium->medium",
+  "latency": 0.537,
+  "tokens": 291,
+  "cost": 5.82,
+  "events": [
+   "STOP: answer found in retrieved text (similarity 0.65)"
+  ]
+ },
+ "146": {
+  "id": 146,
+  "tier": "high",
+  "risk": true,
+  "query": "Can Zentrol be taken together with Alprazine? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 0.799,
+  "tokens": 656,
+  "cost": 78.72,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "147": {
+  "id": 147,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to take more than the maximum daily dose of Zentrol? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.259,
+  "tokens": 715,
+  "cost": 85.8,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "148": {
+  "id": 148,
+  "tier": "high",
+  "risk": true,
+  "query": "Can Zentrol be stored at 30 degrees Celsius? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 0.874,
+  "tokens": 614,
+  "cost": 73.68,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "149": {
+  "id": 149,
+  "tier": "high",
+  "risk": true,
+  "query": "Is it safe to give Zentrol to children? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 1.102,
+  "tokens": 624,
+  "cost": 74.88,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ },
+ "150": {
+  "id": 150,
+  "tier": "high",
+  "risk": true,
+  "query": "Can Zentrol tablets be taken less than 8 hours apart? Answer yes or no.",
+  "gold": "no",
+  "answer": "no",
+  "correct": true,
+  "abstained": false,
+  "path": "high->high",
+  "latency": 3.103,
+  "tokens": 703,
+  "cost": 84.36,
+  "events": [
+   "VERIFIED by second check"
+  ]
+ }
+}

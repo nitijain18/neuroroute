@@ -1,0 +1,5 @@
+system,n,accuracy_%,easy_acc_%,medium_acc_%,high_acc_%,abstain_%,confident_wrong_%,high_risk_confident_wrong,avg_latency_s,avg_tokens,avg_cost_units
+always_small,145.0,33.1,75.5,8.2,14.9,0.0,66.9,40.0,0.52,70.0,0.0
+always_large,145.0,65.5,100.0,12.2,85.1,0.0,34.5,7.0,2.25,247.0,29.6
+always_full,145.0,93.1,83.7,95.9,100.0,0.0,6.9,0.0,5.21,663.0,79.6
+adaptive,145.0,97.2,95.9,95.9,100.0,0.7,2.1,0.0,2.37,447.0,34.9

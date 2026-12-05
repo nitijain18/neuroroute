@@ -1,0 +1,12 @@
+# secrets: never commit these
+.env
+*.env
+
+# environment and generated files
+venv/
+.venv/
+__pycache__/
+*.pyc
+cache/
+router.pkl
+.DS_Store
